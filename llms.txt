@@ -1,0 +1,28 @@
+# Snapshot Retention Planner
+
+> Plan which backup snapshots to retain across daily, weekly and monthly calendar buckets.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: UTC snapshot inventory and retention counts
+- Outputs: Keep and prune candidate plan
+- Example: `python tool.py snapshots.json --latest 2 --daily 7 --weekly 4 --monthly 6`
+- Limitations: Never deletes files; missing calendar buckets are skipped and candidates require review.
+- Topics: backup, python, retention, snapshot, storage, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.

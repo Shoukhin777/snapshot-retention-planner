@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "snapshot-retention-planner",
+  "title": "Snapshot Retention Planner",
+  "summary": "Plan which backup snapshots to retain across daily, weekly and monthly calendar buckets.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py snapshots.json --latest 2 --daily 7 --weekly 4 --monthly 6",
+    "inputs": "UTC snapshot inventory and retention counts",
+    "outputs": "Keep and prune candidate plan",
+    "documentation": "README.md",
+    "limitations": "Never deletes files; missing calendar buckets are skipped and candidates require review."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "backup",
+    "python",
+    "retention",
+    "snapshot",
+    "storage",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Backup",
+    "#Python",
+    "#Retention",
+    "#Snapshot",
+    "#Storage",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Plan which backup snapshots to retain across daily, weekly and monthly calendar buckets. Inputs: UTC snapshot inventory and retention counts. Outputs: Keep and prune candidate plan. Limits: Never deletes files; missing calendar buckets are skipped and candidates require review.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

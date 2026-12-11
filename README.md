@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Plan which backup snapshots to retain across daily, weekly and monthly calendar buckets.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | UTC snapshot inventory and retention counts |
+| Output | Keep and prune candidate plan |
+| Limits | Never deletes files; missing calendar buckets are skipped and candidates require review. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py snapshots.json --latest 2 --daily 7 --weekly 4 --monthly 6
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Backup #Python #Retention #Snapshot #Storage #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Plan read-only calendar-bucket retention for backups, retaining latest snapshots plus daily, weekly and monthly representatives.
 
 ## Usage (Python 3.10+)
